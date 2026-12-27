@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self';connect-src 'self' https://*.googleapis.com http://127.0.0.1:8080 http://127.0.0.1:9099;img-src 'self' data: https://www.google.com;base-uri 'none';form-action 'self'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><meta name="color-scheme" content="light dark"><title>Vuvê</title><link rel="icon" href="data:,"><link rel="stylesheet" href="estilo.css"></head><body>
+<main>
+<section id="abrindo"><p class="so">Abrindo…</p></section>
+<section id="falta" hidden><div class="meio"><h1>Falta ligar a central</h1><p>O site está pronto, mas ainda não foi ligado ao Firebase.</p></div></section>
+<section id="outra" hidden><div class="meio"><h1>Já está aberto</h1><p>O Vuvê está aberto em outra aba deste aparelho. Use aquela.</p></div></section>
+<section id="perdeu" hidden><div class="meio"><h1>Conta não encontrada</h1><p>O navegador apagou a entrada desta conta. As mensagens antigas continuam no aparelho, mas é preciso começar uma conta nova. Limpe os dados deste site e abra de novo.</p></div></section>
+<section id="entrada" hidden><form id="entrar" class="meio"><h1>Vuvê</h1><p id="chamada">Mensagens trancadas, do seu celular ao de quem você escolher.</p><label for="nome">Como você quer ser chamado?</label><input id="nome" maxlength="40" autocomplete="given-name" required><button class="btn">Entrar</button><p id="erro" role="alert"></p><small>Protótipo de teste. Sua conta e suas mensagens ficam só neste navegador.</small></form></section>
+<section id="lista" hidden><header><h1>Conversas</h1><button class="btn p" data-convidar>Convidar</button></header><p id="rede" role="status"></p><div id="pessoas"></div><div id="vazio" class="meio"><h2>Chame a primeira pessoa</h2><p>Mande o seu convite. Quando ela abrir o link, vocês já podem conversar.</p><button class="btn" data-convidar>Enviar convite</button></div></section>
+<section id="conversa" hidden><header><button id="voltar" aria-label="Voltar">‹</button><div><b id="quem"></b><small id="onde" role="status"></small></div><button id="seguro">Código</button></header><div id="info" hidden><b id="cod"></b><p>Compare com a outra pessoa. Se for igual nos dois celulares, ninguém está no meio da conversa.</p></div><div id="msgs" role="log" aria-live="polite"></div><form id="escrever"><textarea id="texto" rows="1" maxlength="4000" placeholder="Mensagem" aria-label="Mensagem"></textarea><button class="btn" aria-label="Enviar">Enviar</button></form></section>
+</main><div id="aviso" role="status" hidden></div>
+<script src="config.js"></script><script src="app.js" type="module"></script></body></html>
